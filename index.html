@@ -34,6 +34,84 @@
 <section class="block" id="ecosystem-introduction"><div class="wrap"><p class="eyebrow">STATERA · PAI-SG</p><h2><span class="i18n" lang="en">Research and Innovation in the Physical AI Ecosystem</span><span class="i18n" lang="ko">연구 및 혁신 — Physical AI 생태계</span></h2><div class="grid"><article class="card"><h3><span class="i18n" lang="en">Physical AI Spider Grid</span><span class="i18n" lang="ko">Physical AI Spider Grid</span></h3><p><span class="i18n" lang="en">Research explores emerging Physical AI architectures, intelligence capabilities and engineering hypotheses.</span><span class="i18n" lang="ko">Research는 차세대 Physical AI 아키텍처, 지능 역량 및 공학적 가설을 탐구합니다.</span></p><p><a class="btn" href="https://statera-foundation.github.io/#about-pai-sg"><span class="i18n" lang="en">About PAI-SG</span><span class="i18n" lang="ko">PAI-SG 소개</span></a></p></article><article class="card"><h3><span class="i18n" lang="en">Global Engineering Guild</span><span class="i18n" lang="ko">글로벌 엔지니어링 Guild</span></h3><p><span class="i18n" lang="en">The Guild supports the goal of multidisciplinary collaboration around industrial problems and research questions.</span><span class="i18n" lang="ko">Guild는 산업 문제와 연구 과제를 중심으로 다학제 전문가 협업을 지향합니다.</span></p><p><a class="btn" href="https://statera-guild.github.io/#about-guild"><span class="i18n" lang="en">About Guild</span><span class="i18n" lang="ko">Guild 소개</span></a></p></article></div></div></section>
 <!-- STEP08-INTRO-END -->
 
+
+<!-- INDUSTRY-V06-BEGIN -->
+<div id="application-hypotheses">
+<section class="block" id="app-p07">
+<h2>적용 가설과 반증 조건 | Application Hypotheses and Falsification</h2>
+<p><strong>비교 가설 · 현장 실증이나 플랫폼 순위가 아닙니다.</strong> 골프장에서는 같은 안전·품질에서 현행 장비나 일정 조정보다 총 운영 부담이 줄어드는지 묻습니다. 감독·복구까지 포함한 이점이 없거나 잔디 품질이나 분리 조건을 충족하지 못하면 가설을 기각하거나 범위를 좁힙니다(APP-P06). / <strong>Comparison hypotheses, not field results or a platform ranking.</strong> For mowing, test whether total operating burden falls relative to current equipment or scheduling changes at the same safety and finish quality. Reject or narrow the hypothesis if supervision and recovery negate the benefit or turf quality or separation criteria are not met (APP-P06).</p>
+<h3>빌딩 시공: 동일한 공정 기록 임무 | Building construction: the same progress-recording mission</h3>
+<p>목표는 <strong>같은 공정 단계의 동일 관측점에서 정해진 위치·각도·해상도와 위치 정확도를 충족하는 사진 및 위치 기록</strong>입니다. 시간표시, 기록 완전성 및 반복 가능성도 맞춥니다. 계단과 끊긴 동선에서 사족보행이 유효 관측점을 늘릴 수 있는지, 연속 통로에서 실외 바퀴형 AMR이 같은 품질의 기록을 더 낮은 운용 부담으로 만들 수 있는지 비교합니다. 건설 공정이 진행되면 노면·동선이 바뀌므로 경로별로 검증합니다. 이동 관측으로 누락과 재방문이 줄거나 공정 기록의 추적성이 높아지면 인계·진척 확인의 비용이 줄 가능성이 있지만, 이는 실측 전 가설입니다.</p>
+<p>The mission is to <strong>capture images and location records at the same observation points and construction phase, meeting specified position, angle, resolution and localization accuracy</strong>. Match timestamps, record completeness and repeatability requirements. Compare whether a quadruped reaches more valid observation points on stairs or discontinuous routes, and whether an outdoor wheeled AMR produces the same records with lower operating burden on continuous routes. Validate by route as surfaces and circulation change with construction. Less missing coverage or fewer repeat visits and better progress traceability could reduce handover or progress-review costs; that remains a hypothesis until measured.</p>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;border-bottom:1px solid #8886">비교 대안 / Comparator</th>
+  <th style="padding:0.6rem;text-align:left;border-bottom:1px solid #8886">적용 조건과 확인 사항 / Conditions and checks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">사족보행 / Quadruped</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">계단·불연속 지형의 접근성 후보. 계단 형상·잔해·미끄럼·센서 하중과 안정성, 개입·회수 부담을 확인. / Candidate for stairs and discontinuous terrain. Check stair geometry, debris, traction, sensor payload and stability, intervention and recovery.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">실외 바퀴형 AMR / Outdoor wheeled AMR</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">연속 통로·램프의 반복 기록 후보. 통로 폭·선회·턱·경사·노면·견인력, 탑재 여유와 운용시간을 확인. / Candidate for repeatable records along continuous routes and ramps. Check width, turning clearance, steps, grade, surface, traction, payload margin and runtime.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">궤도형 / Tracked platform</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">거친 연속 노면의 후보. 등판·접지뿐 아니라 선회 공간, 바닥 손상, 운반·복구를 확인. / Candidate for rough continuous surfaces. Check traction and grades as well as turning clearance, surface damage, transport and recovery.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">UAV / Aerial imaging</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">지상 동선 밖의 시야 후보. 이착륙·비행 권한, 바람·가림, 위치와 해상도의 동등성을 확인. / Candidate for views off ground routes. Check launch and flight authorization, wind, occlusion and equivalent positioning and resolution.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">고정식 / Fixed imaging</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">정해진 시야의 빈번한 기록에 적합할 수 있음. 사각·배치 변경·전원·통신·신규 관측점 설치비를 확인. / May provide frequent records within fixed lines of sight. Check blind spots, site changes, power, connectivity and installation costs for new viewpoints.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">수동 / Manual capture</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">유연한 경로와 예외 대응을 가진 기준선. 접근 허가·일관성·인력시간·재방문을 확인. / Baseline with flexible routing and exception handling. Check access, consistency, staff time and revisits.</td>
+</tr>
+</tbody>
+</table></div>
+<p>각 대안의 <strong>접근 가능 지점, 실제 센서·하중 구성, 경사와 노면, 임무당 에너지·운용시간, 유효 기록률·누락·재촬영, 개입·복구 및 준비·정비를 포함한 총비용</strong>을 같은 임무에서 비교합니다. 필요하면 경로 구간별 결과를 나누고, 도달 불가를 분모에서 빼지 않습니다. 안전·현장 승인에 맞지 않는 방식은 시험하지 않습니다. 단순한 대안이 같은 기록 품질·안전에서 부담이 더 적다면 더 복잡한 플랫폼을 우선하지 않습니다. 자재 운반, 공사 합격 판정 및 법정 검사 대체는 이 비교 범위 밖입니다.</p>
+<p>For the same mission, compare <strong>reachable points, actual sensor and payload configuration, slope and surface, energy per mission and runtime, valid records, omissions and retakes, intervention and recovery, and total costs including setup and maintenance</strong>. Break results down by route segment when needed; keep unreachable points in the denominator. Do not test options lacking required safety or site authorization. Prefer no more complexity than needed if a simpler option meets the same record quality and safety at lower burden. Material transport, construction acceptance and statutory inspection replacement are outside this comparison.</p>
+<p>건설 연구의 주제를 확인할 참고문헌이며, 사족보행의 임무 우위, 경제성이나 PAI-SG 실증의 근거는 아닙니다. / These references identify research topics, not evidence of quadruped superiority, economics or PAI-SG validation: Tuomisto et al., 2026, <a href="https://doi.org/10.1016/j.autcon.2025.106571" title="Automating on-site object inspection with a quadruped robot and BIM">4</a>; Halder et al., 2023, <a href="https://doi.org/10.1016/j.jobe.2022.105814" title="Construction inspection &amp; monitoring with quadruped robots in future human-robot teaming: A preliminary study">5</a>.</p>
+<h3>후속 적용 후보 | Further application candidates</h3>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;border-bottom:1px solid #8886">분야 / Area</th>
+  <th style="padding:0.6rem;text-align:left;border-bottom:1px solid #8886">탐색할 가치와 먼저 확인할 조건 / Potential value and first checks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">물류센터 시공 / Logistics facility construction</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>시공 중 지정 자재 운반</strong>에서 이동·인계 지연 감소 가능성. 실제 하중, 적재·하역·인계, 임시 통로, 작업자 분리, 수동 복귀 시간을 비교. 완공 후 창고 운영과 별개. / Potentially fewer transit and handover delays in <strong>designated material movements during construction</strong>. Compare loads, loading and handover, temporary routes, worker separation and manual fallback time. Separate from warehouse operations after completion.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">교량 / Bridges</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">접근 곤란 지점의 관측 범위와 기록 추적성 개선 가능성. 기존 관측과 보조 촬영의 접근 권한·가림·거리·결함 확인 가능성·기록 위치를 비교. 전문 판단이나 법정 검사 대체 제외. / Potential for better coverage and traceability at difficult observation points. Compare access, occlusion, distance, ability to observe defects and record location against current practice. No replacement of professional judgment or statutory inspection.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">도로 / Roads</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">포장 결함 영상·위치 기록의 반복성과 재방문 우선순위 개선 가능성. 교통·작업 간섭, 날씨·조도, 위치 오차, 누락·오탐과 수동 확인을 비교. / Potential for repeatable pavement imagery and positioning and better prioritization of revisits. Compare traffic and work disruption, weather and lighting, position error, misses and false positives, and manual confirmation.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">터널 / Tunnels</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">지정 구간의 영상·계측 반복과 누락 확인 가능성. 저조도, 위성 위치 신호가 없는 구간의 위치 기록, 통신 단절 시 기록 보존·중단·회수, 기존 점검과의 간섭을 확인. / Potential for repeatable imagery or measurements and detection of missing records in defined segments. Check low light, localization without satellite signals, record retention, stopping and recovery during network loss, and disruption to existing inspections.</td>
+</tr>
+</tbody>
+</table></div>
+<p>후속 후보는 수요·현장 성능·경제성이 검증됐다는 뜻이 아닙니다. / Candidate status does not establish demand, field performance or economics.</p>
+<p><strong>다음 / Next:</strong> APP-P03 근거 / Evidence status · APP-P05 대안 / Alternatives · APP-P06 예제 / Example · APP-P08 평가 / Evaluation.</p>
+</section>
+</div>
+<!-- INDUSTRY-V06-END -->
 <section class="block" id="about"><div class="wrap">
 <p class="eyebrow">WG05 · Research</p>
 <h2><span class="i18n" lang="en">Advanced Research &amp; Technology Innovation</span><span class="i18n" lang="ko">첨단 연구와 기술 혁신</span></h2>
